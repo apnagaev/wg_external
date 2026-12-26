@@ -1,4 +1,7 @@
 # wg_external
+
+**Каналы Nagaev Project** · [MAX](https://max.ru/channel_nagaevproject) · [Telegram](https://t.me/nagaevproject)
+
 1. Скачать wg.sh и docker-compose.yaml в папку /docker-compose
 2. В файле docker-compose.yaml указать логин\пароль для консоли и для почты
 3. Выполнить bash ./wg.sh
